@@ -1,0 +1,64 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="https://maven.apache.org/surefire/maven-surefire-plugin/xsd/surefire-test-report.xsd" version="3.0.2" name="com.ghosttrace.AppTest" time="0.07" tests="1" errors="0" skipped="0" failures="0">
+  <properties>
+    <property name="java.specification.version" value="21"/>
+    <property name="sun.cpu.isalist" value="amd64"/>
+    <property name="sun.jnu.encoding" value="Cp1252"/>
+    <property name="java.class.path" value="C:\Users\bhush\OneDrive\Desktop\Ghost trace jdbc\target\test-classes;C:\Users\bhush\OneDrive\Desktop\Ghost trace jdbc\target\classes;C:\Users\bhush\.m2\repository\org\junit\jupiter\junit-jupiter\5.11.4\junit-jupiter-5.11.4.jar;C:\Users\bhush\.m2\repository\org\junit\jupiter\junit-jupiter-api\5.11.4\junit-jupiter-api-5.11.4.jar;C:\Users\bhush\.m2\repository\org\opentest4j\opentest4j\1.3.0\opentest4j-1.3.0.jar;C:\Users\bhush\.m2\repository\org\junit\platform\junit-platform-commons\1.11.4\junit-platform-commons-1.11.4.jar;C:\Users\bhush\.m2\repository\org\apiguardian\apiguardian-api\1.1.2\apiguardian-api-1.1.2.jar;C:\Users\bhush\.m2\repository\org\junit\jupiter\junit-jupiter-params\5.11.4\junit-jupiter-params-5.11.4.jar;C:\Users\bhush\.m2\repository\org\junit\jupiter\junit-jupiter-engine\5.11.4\junit-jupiter-engine-5.11.4.jar;C:\Users\bhush\.m2\repository\org\junit\platform\junit-platform-engine\1.11.4\junit-platform-engine-1.11.4.jar;"/>
+    <property name="java.vm.vendor" value="JetBrains s.r.o."/>
+    <property name="sun.arch.data.model" value="64"/>
+    <property name="user.variant" value=""/>
+    <property name="java.vendor.url" value="https://openjdk.org/"/>
+    <property name="user.timezone" value="Asia/Calcutta"/>
+    <property name="os.name" value="Windows 11"/>
+    <property name="java.vm.specification.version" value="21"/>
+    <property name="sun.java.launcher" value="SUN_STANDARD"/>
+    <property name="user.country" value="IN"/>
+    <property name="sun.boot.library.path" value="C:\Program Files\Android\Android Studio\jbr\bin"/>
+    <property name="sun.java.command" value="C:\Users\bhush\AppData\Local\Temp\surefire15399811753633188498\surefirebooter-20261205101807828_3.jar C:\Users\bhush\AppData\Local\Temp\surefire15399811753633188498 2026-12-05T10-18-05_808-jvmRun1 surefire-20261205101807828_1tmp surefire_0-20261205101807828_2tmp"/>
+    <property name="jdk.debug" value="release"/>
+    <property name="surefire.test.class.path" value="C:\Users\bhush\OneDrive\Desktop\Ghost trace jdbc\target\test-classes;C:\Users\bhush\OneDrive\Desktop\Ghost trace jdbc\target\classes;C:\Users\bhush\.m2\repository\org\junit\jupiter\junit-jupiter\5.11.4\junit-jupiter-5.11.4.jar;C:\Users\bhush\.m2\repository\org\junit\jupiter\junit-jupiter-api\5.11.4\junit-jupiter-api-5.11.4.jar;C:\Users\bhush\.m2\repository\org\opentest4j\opentest4j\1.3.0\opentest4j-1.3.0.jar;C:\Users\bhush\.m2\repository\org\junit\platform\junit-platform-commons\1.11.4\junit-platform-commons-1.11.4.jar;C:\Users\bhush\.m2\repository\org\apiguardian\apiguardian-api\1.1.2\apiguardian-api-1.1.2.jar;C:\Users\bhush\.m2\repository\org\junit\jupiter\junit-jupiter-params\5.11.4\junit-jupiter-params-5.11.4.jar;C:\Users\bhush\.m2\repository\org\junit\jupiter\junit-jupiter-engine\5.11.4\junit-jupiter-engine-5.11.4.jar;C:\Users\bhush\.m2\repository\org\junit\platform\junit-platform-engine\1.11.4\junit-platform-engine-1.11.4.jar;"/>
+    <property name="sun.cpu.endian" value="little"/>
+    <property name="user.home" value="C:\Users\bhush"/>
+    <property name="user.language" value="en"/>
+    <property name="java.specification.vendor" value="Oracle Corporation"/>
+    <property name="java.version.date" value="2025-07-15"/>
+    <property name="java.home" value="C:\Program Files\Android\Android Studio\jbr"/>
+    <property name="file.separator" value="\"/>
+    <property name="basedir" value="C:\Users\bhush\OneDrive\Desktop\Ghost trace jdbc"/>
+    <property name="java.vm.compressedOopsMode" value="Zero based"/>
+    <property name="line.separator" value="&#10;"/>
+    <property name="java.vm.specification.vendor" value="Oracle Corporation"/>
+    <property name="java.specification.name" value="Java Platform API Specification"/>
+    <property name="intellij.os.virtualization" value="none"/>
+    <property name="jbr.virtualization.information" value="Hyper-V role"/>
+    <property name="surefire.real.class.path" value="C:\Users\bhush\AppData\Local\Temp\surefire15399811753633188498\surefirebooter-20261205101807828_3.jar"/>
+    <property name="user.script" value=""/>
+    <property name="sun.management.compiler" value="HotSpot 64-Bit Tiered Compilers"/>
+    <property name="java.runtime.version" value="21.0.8+-14196175-b1038.72"/>
+    <property name="user.name" value="bhush"/>
+    <property name="stdout.encoding" value="Cp1252"/>
+    <property name="path.separator" value=";"/>
+    <property name="os.version" value="10.0"/>
+    <property name="java.runtime.name" value="OpenJDK Runtime Environment"/>
+    <property name="file.encoding" value="UTF-8"/>
+    <property name="java.vm.name" value="OpenJDK 64-Bit Server VM"/>
+    <property name="localRepository" value="C:\Users\bhush\.m2\repository"/>
+    <property name="java.vendor.url.bug" value="https://bugreport.java.com/bugreport/"/>
+    <property name="java.io.tmpdir" value="C:\Users\bhush\AppData\Local\Temp\"/>
+    <property name="java.version" value="21.0.8"/>
+    <property name="user.dir" value="C:\Users\bhush\OneDrive\Desktop\Ghost trace jdbc"/>
+    <property name="os.arch" value="amd64"/>
+    <property name="java.vm.specification.name" value="Java Virtual Machine Specification"/>
+    <property name="sun.os.patch.level" value=""/>
+    <property name="native.encoding" value="Cp1252"/>
+    <property name="java.library.path" value="C:\Program Files\Android\Android Studio\jbr\bin;C:\WINDOWS\Sun\Java\bin;C:\WINDOWS\system32;C:\WINDOWS;c:\Users\bhush\AppData\Roaming\Code\User\globalStorage\github.copilot-chat\debugCommand;c:\Users\bhush\AppData\Roaming\Code\User\globalStorage\github.copilot-chat\copilotCli;C:\Program Files\Common Files\Oracle\Java\javapath;C:\Program Files\Microsoft\jdk-17.0.17.10-hotspot\bin;C:\Windows\system32;C:\Windows;C:\Windows\System32\Wbem;C:\Windows\System32\WindowsPowerShell\v1.0\;C:\Windows\System32\OpenSSH\;C:\Program Files (x86)\NVIDIA Corporation\PhysX\Common;C:\Program Files\NVIDIA Corporation\NVIDIA NvDLISR;C:\Program Files\MongoDB\Server\7.0\bin;C:\ProgramData\chocolatey\bin;C:\Program Files\Git\cmd;C:\Program Files\nodejs\;C:\Users\bhush\AppData\Local\Android\Sdk;C:\Users\bhush\AppData\Local\Android\Sdk\platform-tools;C:\Users\bhush\AppData\Local\Android\Sdk\emulator;C:\Users\bhush\AppData\Local\Android\Sdk\build-tools;C:\Users\bhush\AppData\Local\Android\Sdk\platforms;C:\Program Files\Microsoft\jdk-17.0.13.11-hotspot\bin;C:\Program Files\Android\Android Studio\jbr\bin;C:\Program Files\cursor\resources\app\bin;C:\WINDOWS\system32;C:\WINDOWS;C:\WINDOWS\System32\Wbem;C:\WINDOWS\System32\WindowsPowerShell\v1.0\;C:\WINDOWS\System32\OpenSSH\;C:\apache-maven-3.9.16-bin\apache-maven-3.9.16\bin;;C:\Program Files\Docker\Docker\resources\bin;C:\Users\bhush\AppData\Local\Programs\Python\Python312\Scripts\;C:\Users\bhush\AppData\Local\Programs\Python\Python312\;C:\Users\bhush\AppData\Local\agy\bin;C:\Users\bhush\.local\bin;C:\Users\bhush\AppData\Local\Programs\Python\Python314\Scripts\;C:\Users\bhush\AppData\Local\Programs\Python\Python314\;C:\Users\bhush\AppData\Local\Programs\Python\Launcher\;C:\Users\bhush\AppData\Local\Microsoft\WindowsApps;C:\Users\bhush\AppData\Local\Programs\Microsoft VS Code\bin;C:\MinGW\bin;C:\Users\bhush\AppData\Local\Programs\mongosh\;C:\Users\bhush\AppData\Local\Android\Sdk;C:\Users\bhush\AppData\Local\Android\Sdk\platform-tools;C:\Users\bhush\AppData\Local\Android\Sdk\emulator;C:\Users\bhush\AppData\Local\Android\Sdk\build-tools;C:\Users\bhush\AppData\Local\Android\Sdk\platforms;C:\Program Files\Microsoft\jdk-17.0.17.10-hotspot\bin;C:\Program Files\Microsoft\jdk-17.0.13.11-hotspot\bin;C:\Program Files\Android\Android Studio\jbr\bin;C:\Users\bhush\AppData\Local\Programs\Antigravity\bin;C:\flutter_windows_3.38.9-stable\flutter\bin;C:\Users\bhush\AppData\Local\Kingsoft\WPS Office\12.1.0.27458\clitool;C:\\Windows\\System32\\wsl.exe;C:\Users\bhush\bin;C:\Program Files (x86)\Nmap;C:\Users\bhush\maven\apache-maven-3.9.9\bin;C:\Program Files\JetBrains\IntelliJ IDEA 2026.2.1\bin;C:\Users\bhush\AppData\Local\Microsoft\WinGet\Links;C:\Users\bhush\AppData\Local\Microsoft\WinGet\Packages\PHP.PHP.8.3_Microsoft.Winget.Source_8wekyb3d8bbwe;;."/>
+    <property name="java.vm.info" value="mixed mode"/>
+    <property name="stderr.encoding" value="Cp1252"/>
+    <property name="java.vendor" value="JetBrains s.r.o."/>
+    <property name="java.vm.version" value="21.0.8+-14196175-b1038.72"/>
+    <property name="sun.io.unicode.encoding" value="UnicodeLittle"/>
+    <property name="java.class.version" value="65.0"/>
+  </properties>
+  <testcase name="projectStarts" classname="com.ghosttrace.AppTest" time="0.036"/>
+</testsuite>
